@@ -1,0 +1,15 @@
+openai<1.0.0
+annoy
+numpy
+scikit-learn
+python-dotenv
+spacy
+jinja2
+transformers
+tiktoken
+autopep8
+jedi
+networkx
+streamlit
+pylint
+pygame
